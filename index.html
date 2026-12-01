@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Главная · Импульс / Техника</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable position-absolute top-0 start-0 bg-white p-2 skip" href="#content">Перейти к содержанию</a>
+  <header class="site-header border-bottom">
+    <nav class="navbar navbar-expand-md py-3" aria-label="Основное меню">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">ИМПУЛЬС<span class="brand-mark ms-1" aria-hidden="true">↗</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-nav" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="site-nav">
+          <ul class="navbar-nav ms-auto gap-md-3">
+            <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Главная</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+            <li class="nav-item"><a class="nav-link" href="product.html">Характеристики</a></li>
+            <li class="nav-item"><a class="nav-link" href="order.html">Заявка</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="content" class="container py-4 py-lg-5" tabindex="-1">
+
+    <section class="shop-hero rounded-4 overflow-hidden" aria-labelledby="hero">
+      <div class="row g-0 align-items-stretch">
+        <div class="col-12 col-lg-6 d-flex flex-column justify-content-center p-4 p-md-5">
+          <p class="hero-kicker">Магазин электроники</p>
+          <h1 class="display-2 fw-bold" id="hero">Техника на каждый день</h1>
+          <p class="lead mt-2 mb-4">Выберите ноутбук для работы, смартфон для связи или аксессуар для поездок.</p>
+          <div><a class="btn btn-accent btn-lg" href="catalog.html">Смотреть каталог ↗</a></div>
+        </div>
+        <div class="col-12 col-lg-6 hero-photo position-relative">
+          <img class="w-100 h-100 object-fit-cover" src="images/pulse.webp" width="512" height="512" alt="Смартфон Pulse X1">
+          <a class="hero-caption btn btn-light position-absolute bottom-0 end-0 m-3" href="product.html#pulse">Pulse X1 ↗</a>
+        </div>
+      </div>
+    </section>
+    <section class="mt-5" aria-labelledby="popular">
+      <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-3"><h2 class="h1 mb-0" id="popular">Популярные модели</h2><a href="catalog.html">Весь каталог ↗</a></div>
+      <div class="row g-3 g-lg-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card h-100 product-card">
+          <img class="card-img-top product-photo" src="images/orbit.webp" width="512" height="512" alt="Ноутбук Orbit 14 Pro" loading="lazy">
+          <div class="card-body d-flex flex-column p-4">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+              <span class="small text-body-secondary">Ноутбук</span><span class="badge rounded-pill shop-badge">Выбор редакции</span>
+            </div>
+            <h3 class="h4 card-title">Orbit 14 Pro</h3>
+            <p class="card-text text-body-secondary">OLED 14″ · 16 ГБ · SSD 512 ГБ</p>
+            <div class="mt-auto d-flex flex-wrap align-items-center justify-content-between gap-2">
+              <strong>89 990 ₽</strong>
+              <a class="btn btn-sm btn-outline-dark" href="product.html#orbit" aria-label="Подробнее о Orbit 14 Pro">Подробнее ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card h-100 product-card">
+          <img class="card-img-top product-photo" src="images/pulse.webp" width="512" height="512" alt="Смартфон Pulse X1" loading="lazy">
+          <div class="card-body d-flex flex-column p-4">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+              <span class="small text-body-secondary">Смартфон</span><span class="badge rounded-pill shop-badge">Новинка</span>
+            </div>
+            <h3 class="h4 card-title">Pulse X1</h3>
+            <p class="card-text text-body-secondary">AMOLED 6,4″ · 128 ГБ · 5G</p>
+            <div class="mt-auto d-flex flex-wrap align-items-center justify-content-between gap-2">
+              <strong>44 990 ₽</strong>
+              <a class="btn btn-sm btn-outline-dark" href="product.html#pulse" aria-label="Подробнее о Pulse X1">Подробнее ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card h-100 product-card">
+          <img class="card-img-top product-photo" src="images/echo.webp" width="512" height="512" alt="Наушники Echo Studio" loading="lazy">
+          <div class="card-body d-flex flex-column p-4">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+              <span class="small text-body-secondary">Наушники</span>
+            </div>
+            <h3 class="h4 card-title">Echo Studio</h3>
+            <p class="card-text text-body-secondary">Bluetooth 5.3 · до 40 ч</p>
+            <div class="mt-auto d-flex flex-wrap align-items-center justify-content-between gap-2">
+              <strong>14 990 ₽</strong>
+              <a class="btn btn-sm btn-outline-dark" href="product.html#echo" aria-label="Подробнее о Echo Studio">Подробнее ↗</a>
+            </div>
+          </div>
+        </article>
+      </div></div>
+    </section>
+    <section class="mt-5" aria-labelledby="advantages">
+      <h2 class="h1 mb-3" id="advantages">Как выбрать</h2>
+      <div class="row g-3">
+        <div class="col-12 col-md-6 col-lg-4"><div class="guide-panel rounded-3 h-100 p-4"><h3 class="h5">Для учёбы</h3><p>Сравните диагональ и тип экрана ноутбуков.</p><a href="catalog.html#compare">Сравнение моделей ↗</a></div></div>
+        <div class="col-12 col-md-6 col-lg-4"><div class="guide-panel rounded-3 h-100 p-4"><h3 class="h5">Для поездок</h3><p>Уточните автономность и способ зарядки аксессуаров.</p><a href="catalog.html#accessories">Аксессуары ↗</a></div></div>
+        <div class="col-12 col-md-6 col-lg-4"><div class="guide-panel rounded-3 h-100 p-4"><h3 class="h5">Перед заявкой</h3><p>Посмотрите состав заявки и правила заполнения.</p><a href="order.html#order-faq">Частые вопросы ↗</a></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="border-top mt-4">
+    <div class="container py-4 d-flex flex-wrap justify-content-between gap-2">
+      <span class="fw-semibold">ИМПУЛЬС</span>
+      <span class="text-body-secondary">Учебный магазин электроники</span>
+    </div>
+  </footer>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
