@@ -1,0 +1,48 @@
+:root {
+  --ink: #13202c;
+  --canvas: #f7f5ef;
+  --accent: #ffbc70;
+  --accent-hover: #ffaa52;
+  --line: #dedbd3;
+  --bs-body-color: var(--ink);
+  --bs-body-bg: var(--canvas);
+  --bs-link-color-rgb: 39, 72, 110;
+  --bs-link-hover-color-rgb: 18, 38, 63;
+}
+.site-header, .product-card { background: #fffdfa; }
+.brand-mark { color: #983d13; }
+.navbar .nav-link.active { font-weight: 700; }
+.skip { z-index: 1100; }
+:focus-visible { outline: 3px solid #2763a2; outline-offset: 3px; }
+.shop-hero { background: #152633; color: #fff7eb; }
+.shop-hero .lead { max-width: 33ch; color: #e6e9ea; }
+.hero-kicker { color: var(--accent); text-transform: uppercase; letter-spacing: .12em; font-weight: 750; font-size: .78rem; }
+.hero-photo { min-height: 17rem; background: #e2dddb; }
+.hero-photo img { position: absolute; inset: 0; object-position: center; object-fit: contain !important; }
+.shop-hero .display-2, .page-title { letter-spacing: -.05em; }
+.page-title { font-size: clamp(2.4rem, 6vw, 4.5rem); font-weight: 760; }
+.btn-accent {
+  --bs-btn-color: #152633;
+  --bs-btn-bg: var(--accent);
+  --bs-btn-border-color: var(--accent);
+  --bs-btn-hover-color: #152633;
+  --bs-btn-hover-bg: var(--accent-hover);
+  --bs-btn-hover-border-color: var(--accent-hover);
+  --bs-btn-active-color: #152633;
+  --bs-btn-active-bg: #ff9a3e;
+  --bs-btn-active-border-color: #ff9a3e;
+  --bs-btn-disabled-color: #152633;
+  --bs-btn-disabled-bg: var(--accent);
+  --bs-btn-disabled-border-color: var(--accent);
+  --bs-btn-focus-shadow-rgb: 188, 87, 30;
+  font-weight: 700;
+}
+.shop-badge { background: #f7dfc7; color: #703412; }
+.product-photo { aspect-ratio: 1; object-fit: cover; }
+.product-card { border-color: var(--line); }
+.product-card:focus-within, .product-card:hover { border-color: #9c5e37; }
+.guide-panel { background: #efe9dd; }
+.model-list > .model { display: none; }
+.model-list > .model:target, .model-list:not(:has(> .model:target)) > :first-child { display: block; }
+[hidden] { display: none !important; }
+@media (min-width: 992px) { .hero-photo { min-height: 27rem; } }
